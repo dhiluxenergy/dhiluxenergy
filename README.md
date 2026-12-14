@@ -10,6 +10,8 @@
   <a href="https://dhiluxenergy.pages.dev"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://dhilux.pages.dev"><b>Web app</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/dhiluxenergy/dhilux-releases/releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dhilux-energy/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/dhilux.energy/"><b>Instagram</b></a> &nbsp;·&nbsp;
   <a href="mailto:dhilux.energy@gmail.com"><b>Contact</b></a>
 </p>
 
@@ -35,3 +37,5 @@ flow, level and pressure transmitters.
 ### Get in touch
 
 Quotes, pilot projects, integration with your platform or support: **[dhilux.energy@gmail.com](mailto:dhilux.energy@gmail.com)**
+
+Follow DHILUX on [LinkedIn](https://www.linkedin.com/in/dhilux-energy/) and [Instagram](https://www.instagram.com/dhilux.energy/).
