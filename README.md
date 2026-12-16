@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://dhiluxofficial.pages.dev"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://dhilux.pages.dev"><b>Web app</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/dhiluxenergy/dhilux-releases/releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/dhiluxofficial/dhilux-releases/releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/dhiluxofficial/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/dhiluxofficial/"><b>Instagram</b></a> &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@dhiluxofficial"><b>YouTube</b></a> &nbsp;·&nbsp;
