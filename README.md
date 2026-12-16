@@ -7,15 +7,15 @@
 <i>Powering intelligence. Engineering the future.</i></p>
 
 <p align="center">
-  <a href="https://dhiluxenergy.pages.dev"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://dhiluxofficial.pages.dev"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://dhilux.pages.dev"><b>Web app</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/dhiluxenergy/dhilux-releases/releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/dhilux-energy/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/dhilux.energy/"><b>Instagram</b></a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@dhiluxenergy"><b>YouTube</b></a> &nbsp;·&nbsp;
-  <a href="https://www.facebook.com/profile.php?id=61597297755545"><b>Facebook</b></a> &nbsp;·&nbsp;
-  <a href="https://x.com/DhiluxEnergy"><b>X</b></a> &nbsp;·&nbsp;
-  <a href="mailto:dhilux.energy@gmail.com"><b>Contact</b></a>
+  <a href="https://www.linkedin.com/in/dhiluxofficial/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/dhiluxofficial/"><b>Instagram</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@dhiluxofficial"><b>YouTube</b></a> &nbsp;·&nbsp;
+  <a href="https://www.facebook.com/dhiluxofficial"><b>Facebook</b></a> &nbsp;·&nbsp;
+  <a href="https://x.com/dhiluxofficial"><b>X</b></a> &nbsp;·&nbsp;
+  <a href="mailto:dhiluxofficial@gmail.com"><b>Contact</b></a>
 </p>
 
 ---
@@ -65,7 +65,7 @@ These are planned product families; each one will be announced when it is availa
 
 ### Get in touch
 
-Partnerships, pilot projects, product enquiries and quotes: **[dhilux.energy@gmail.com](mailto:dhilux.energy@gmail.com)** ·
+Partnerships, pilot projects, product enquiries and quotes: **[dhiluxofficial@gmail.com](mailto:dhiluxofficial@gmail.com)** ·
 Perambalur, Tamil Nadu, India
 
-Follow DHILUX on [LinkedIn](https://www.linkedin.com/in/dhilux-energy/), [Instagram](https://www.instagram.com/dhilux.energy/), [YouTube](https://www.youtube.com/@dhiluxenergy), [Facebook](https://www.facebook.com/profile.php?id=61597297755545) and [X](https://x.com/DhiluxEnergy).
+Follow DHILUX on [LinkedIn](https://www.linkedin.com/in/dhiluxofficial/), [Instagram](https://www.instagram.com/dhiluxofficial/), [YouTube](https://www.youtube.com/@dhiluxofficial), [Facebook](https://www.facebook.com/dhiluxofficial) and [X](https://x.com/dhiluxofficial).
