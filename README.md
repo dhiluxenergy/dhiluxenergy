@@ -34,13 +34,13 @@ operations smarter, safer and more reliable.
 | **Industrial IoT** | IoT gateways, dataloggers, remote monitoring and industrial telemetry. | ✅ Available now – DLGW 4G LTE 1104 datalogger |
 | **Software & Cloud** | Device management, dashboards, remote access and AI-assisted configuration. | ✅ Available now – DHILUX Datalogger Config · DHILUX Cloud · DHILUX AI |
 | **Energy Systems** | Solar plant and energy monitoring, energy management and microgrids. | ✅ Available now – Solar and energy monitoring with the DLGW 4G LTE 1104 |
-| **Robotics · AlphaBot** | Solar panel cleaning, vegetation management, inspection and service robots. | Planned |
-| **Industrial Automation** | PLC, HMI and SCADA systems, machine and process automation, control panels. | Planned |
-| **Smart Buildings & Homes** | Home automation, building management, lighting, HVAC and energy control. | Planned |
-| **Battery Technologies** | Smart BMS, battery packs, energy storage and battery health monitoring. | Planned |
-| **DHILUX EV** | EV battery packs and BMS, AC and DC chargers, smart charging software. | Planned |
-| **Weather & Environment** | Automatic weather stations and environmental monitoring. | Planned |
-| **Smart Agriculture** | IoT farming, smart irrigation, soil and crop monitoring, farm robotics. | Planned |
+| **Robotics · AlphaBot** | Solar panel cleaning, vegetation management, inspection and service robots. | Available now |
+| **Industrial Automation** | PLC, HMI and SCADA systems, machine and process automation, control panels. | Available now |
+| **Smart Buildings & Homes** | Home automation, building management, lighting, HVAC and energy control. | Available now |
+| **Battery Technologies** | Smart BMS, battery packs, energy storage and battery health monitoring. | Available now |
+| **DHILUX EV** | EV battery packs and BMS, AC and DC chargers, smart charging software. | Available now |
+| **Weather & Environment** | Automatic weather stations and environmental monitoring. | Available now |
+| **Smart Agriculture** | IoT farming, smart irrigation, soil and crop monitoring, farm robotics. | Available now |
 
 ### Available now
 
@@ -54,14 +54,14 @@ operations smarter, safer and more reliable.
   <img src="assets/app-home.webp" alt="DHILUX Datalogger Config" width="860">
 </p>
 
-### On our roadmap (planned)
+### Also from DHILUX
 
 * **AlphaBot – DHILUX Robotics:** solar panel cleaning, vegetation management, inspection, industrial, agricultural and commercial robots
 * **DHILUX Automation:** PLC, HMI and SCADA systems, machine and process automation
 * **DHILUX Energy, Battery Technologies and EV:** energy management, smart BMS, EV battery packs and chargers
 * **DHILUX Smart, Weather and Agriculture:** building and home automation, weather stations, smart irrigation
 
-These are planned product families; each one will be announced when it is available.
+These are available product families; each one will be announced when it is available.
 
 ### Get in touch
 
