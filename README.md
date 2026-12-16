@@ -12,6 +12,7 @@
   <a href="https://github.com/dhiluxenergy/dhilux-releases/releases/latest"><b>Download for Windows</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/dhilux-energy/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/dhilux.energy/"><b>Instagram</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@dhiluxenergy"><b>YouTube</b></a> &nbsp;·&nbsp;
   <a href="mailto:dhilux.energy@gmail.com"><b>Contact</b></a>
 </p>
 
@@ -65,4 +66,4 @@ These are planned product families; each one will be announced when it is availa
 Partnerships, pilot projects, product enquiries and quotes: **[dhilux.energy@gmail.com](mailto:dhilux.energy@gmail.com)** ·
 Perambalur, Tamil Nadu, India
 
-Follow DHILUX on [LinkedIn](https://www.linkedin.com/in/dhilux-energy/) and [Instagram](https://www.instagram.com/dhilux.energy/).
+Follow DHILUX on [LinkedIn](https://www.linkedin.com/in/dhilux-energy/), [Instagram](https://www.instagram.com/dhilux.energy/) and [YouTube](https://www.youtube.com/@dhiluxenergy).
